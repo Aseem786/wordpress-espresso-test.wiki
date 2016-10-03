@@ -1,4 +1,5 @@
 Installation Setup:
+
 1) Download the code from this link https://github.com/wordpress-mobile/WordPress-Android
 
 2) In the WordPress-Android\WordPress\gradle.properties file, change the following
