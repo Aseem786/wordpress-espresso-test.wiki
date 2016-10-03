@@ -8,7 +8,11 @@ wp.oauth.redirect_uri=http://android.wordpress.org/
  
 3) Now Download the code from this link https://github.com/Aseem786/wordpress-espresso-test
 Follow the below instructions:
+
 a)Place the downloaded “Tests” and “Utils” folders in “WordPress-Android\WordPress\src\androidTest\java\”
+
 b)Place the downloaded “libs” folder in “WordPress-Android\WordPress\”
+
 c)Replace the downloaded “Build.gradle” file with the file present in  “WordPress-Android\WordPress\”
+
 d)Download the “testData.properties” from this link.Please the downloaded “testData.properties”file in “WordPress-Android\WordPress\src\androidTest\assets\”
